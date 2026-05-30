@@ -1,0 +1,4 @@
+--MOSTRAR QUAIS TABELAS EXISTEM
+.tables 
+
+--no mySql é assim: SHOW TABLES
